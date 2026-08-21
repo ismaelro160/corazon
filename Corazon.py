@@ -5,8 +5,8 @@ from sklearn import datasets
 from sklearn.tree import DecisionTreeClassifier
 
 
-st.write(''' # Predicción de enfermedad cardiaca ''')
-st.image("corazon.png", caption="Los datos provienen de los estudios clínicos de la Clínica Cleveland.")
+st.write(''' # que tal andas del corazon ''')
+st.image("corazon.png", checate midete muevetete .")
 
 st.header('Datos de evaluación')
 
