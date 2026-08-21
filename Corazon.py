@@ -6,7 +6,7 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 st.write(''' # que tal andas del corazon ''')
-st.image("corazon.png", checate midete muevetete.")
+st.image("corazon.png", "checate midete muevetete.")
 
 st.header('Datos de evaluación')
 
